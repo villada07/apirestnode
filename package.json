@@ -5,7 +5,8 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "dev": "nodemon routes/index.js"
+      "dev": "nodemon routes/index.js",
+    "start": "node routes/index.js"
   },
   "keywords": [],
   "author": "",
